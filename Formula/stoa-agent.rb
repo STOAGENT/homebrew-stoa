@@ -1,10 +1,10 @@
 class StoaAgent < Formula
-  desc "STOA Agent — a chamber of six sovereign LLMs + one dispatcher (CLI)"
+  desc "STOA Agent — a chamber of six personas + one dispatcher (CLI)"
   homepage "https://stoax.xyz"
   # Stable source: PyPI sdist (more reliable + cacheable than GitHub Release
   # asset; trusted-publisher OIDC chain guarantees authenticity).
-  url "https://files.pythonhosted.org/packages/eb/de/4440241820da5e6e2e253fce162f761c2c27884d71d808bbd8161859f909/stoa_agent-0.14.4.tar.gz"
-  sha256 "bd9dc6ffd3ba19b1b595586a445fbd66a4bcadf2b9ccb503e429ff7da7aa2014"
+  url "https://files.pythonhosted.org/packages/e3/8b/796d5cdaa647e9b34161e0e166c0e35c1de5a620a1d214743fda189283d8/stoa_agent-0.14.5.tar.gz"
+  sha256 "c723c79eb271c103864eb07e0e328f4e50f165298888cef767c267b4c5684646"
   license "MIT"
 
   depends_on "python@3.13"
