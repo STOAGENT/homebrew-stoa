@@ -12,7 +12,7 @@ brew install stoa-agent
 Then:
 
 ```bash
-stoa --version    # STOA Agent v0.14.5 (2026.5.28)
+stoa --version    # STOA Agent v0.14.6 (2026.5.28)
 stoa              # start chatting (runs setup wizard on first run)
 ```
 

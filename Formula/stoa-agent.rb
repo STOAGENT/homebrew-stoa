@@ -3,8 +3,8 @@ class StoaAgent < Formula
   homepage "https://stoax.xyz"
   # Stable source: PyPI sdist (more reliable + cacheable than GitHub Release
   # asset; trusted-publisher OIDC chain guarantees authenticity).
-  url "https://files.pythonhosted.org/packages/e3/8b/796d5cdaa647e9b34161e0e166c0e35c1de5a620a1d214743fda189283d8/stoa_agent-0.14.5.tar.gz"
-  sha256 "c723c79eb271c103864eb07e0e328f4e50f165298888cef767c267b4c5684646"
+  url "https://files.pythonhosted.org/packages/b2/2b/44da73c5b6122610f35f2c24f70e8576c0aeae114b997091147a1d6b3734/stoa_agent-0.14.6.tar.gz"
+  sha256 "c6ce32365c44f02a2c0b6339cceb681119a58fa2720952480c4fc21ea942b326"
   license "MIT"
 
   depends_on "python@3.13"
